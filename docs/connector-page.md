@@ -52,7 +52,7 @@ The [demo overview](https://joelwatson.com/a11y-mcp/demo/) explains both pages.
 
 ## Run it on your own computer
 
-The code is open source under the MIT License: [source code on GitHub](https://github.com/KWADMOD/accessibility-page-check). For Claude Desktop, download `accessibility-mcp-demo.mcpb` from the [latest release](https://github.com/KWADMOD/accessibility-page-check/releases/latest), then in Claude Desktop open Settings > Desktop app > Manage (next to Extensions; Settings > Extensions in older versions) > Advanced settings > Install Extension… and choose the file. The README has the full steps, including Claude Code.
+The code is open source under the MIT License: [source code on GitHub](https://github.com/joelwatson-a11y/accessibility-page-check). For Claude Desktop, download `accessibility-mcp-demo.mcpb` from the [latest release](https://github.com/joelwatson-a11y/accessibility-page-check/releases/latest), then in Claude Desktop open Settings > Desktop app > Manage (next to Extensions; Settings > Extensions in older versions) > Advanced settings > Install Extension… and choose the file. The README has the full steps, including Claude Code.
 
 ## Limits
 

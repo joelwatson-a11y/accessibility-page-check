@@ -18,7 +18,7 @@ This is a demo. Hosted limits: pages up to 2 MB, pages nested deeper than 400 le
 
 ## Run it locally
 
-**Easiest: install the bundle in Claude Desktop.** Download `accessibility-mcp-demo.mcpb` from the [latest release](https://github.com/KWADMOD/accessibility-page-check/releases/latest).
+**Easiest: install the bundle in Claude Desktop.** Download `accessibility-mcp-demo.mcpb` from the [latest release](https://github.com/joelwatson-a11y/accessibility-page-check/releases/latest).
 1. In Claude Desktop, open **Settings > Desktop app** and choose **Manage** next to **Extensions**. (In the older Settings layout this is **Settings > Extensions**.)
 2. Click **Advanced settings**, find the **Extension Developer** section and click **Install Extension…**.
 3. Choose the `accessibility-mcp-demo.mcpb` file you downloaded, then follow the prompts to install. Claude may warn that the extension is unsigned or that it runs on your computer; that is normal for an extension you install from a file. This one only fetches the public pages you ask about, refuses private and internal addresses, and stores nothing.
